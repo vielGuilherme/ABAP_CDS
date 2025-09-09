@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service definition para conexões'
+define service ZSD_CONNECTION {
+  expose ZDT_CONNECTION;
+  expose ZDT_FLIGHT;
+}
